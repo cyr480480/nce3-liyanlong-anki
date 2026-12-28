@@ -32,10 +32,10 @@
 
 | 资源包 | 适用场景 | 体积 | 一键下载 |
 | --- | --- | ---: | :---: |
-| **精编全册主包（推荐）**<br>`NCE3-LiYanlong-Full-2941cards.apkg` | 1 个总牌组 + 60 个单课子牌组，**1,479 条笔记 / 2,941 张卡**（1,479 精读 + 1,462 听音），内嵌 1,462 条正常速美音 + 12 张配图 | 46.5 MB | **[立即下载](https://github.com/Zcj159357/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-Full-2941cards.apkg)** |
-| **慢速美音听音补充包（可选）**<br>`NCE3-LiYanlong-SlowAudio-1462cards.apkg` | **独立牌组 / 模型 / GUID**，1,462 张纯听音卡（语速 `-20%`，354 词汇听音 + 1,108 句子听写），背面只留释义/译文，专攻精听与跟读，不影响主包 | 48.6 MB | **[立即下载](https://github.com/Zcj159357/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-SlowAudio-1462cards.apkg)** |
-| **60 单课包合集压缩包**<br>`NCE3-LiYanlong-60-Single-Lessons.zip` | 解压后为 60 个独立单课 `.apkg`，与主包**同 GUID 不重复**，适合学一课导一课 | 51.8 MB | **[立即下载](https://github.com/Zcj159357/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-60-Single-Lessons.zip)** |
-| **全册离线 HTML 预览包**<br>`NCE3-LiYanlong-Offline-HTML-Preview.zip` | 无需安装 Anki！解压后直接用浏览器打开即可试看全 60 课 1,479 张精读卡，支持在线播放美音、点击复制时间码与深浅色切换 | 42.0 MB | **[立即下载](https://github.com/Zcj159357/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-Offline-HTML-Preview.zip)** |
+| **精编全册主包（推荐）**<br>`NCE3-LiYanlong-Full-2941cards.apkg` | 1 个总牌组 + 60 个单课子牌组，**1,479 条笔记 / 2,941 张卡**（1,479 精读 + 1,462 听音），内嵌 1,462 条正常速美音 + 12 张配图 | 46.5 MB | **[立即下载](https://github.com/cyr480480/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-Full-2941cards.apkg)** |
+| **慢速美音听音补充包（可选）**<br>`NCE3-LiYanlong-SlowAudio-1462cards.apkg` | **独立牌组 / 模型 / GUID**，1,462 张纯听音卡（语速 `-20%`，354 词汇听音 + 1,108 句子听写），背面只留释义/译文，专攻精听与跟读，不影响主包 | 48.6 MB | **[立即下载](https://github.com/cyr480480/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-SlowAudio-1462cards.apkg)** |
+| **60 单课包合集压缩包**<br>`NCE3-LiYanlong-60-Single-Lessons.zip` | 解压后为 60 个独立单课 `.apkg`，与主包**同 GUID 不重复**，适合学一课导一课 | 51.8 MB | **[立即下载](https://github.com/cyr480480/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-60-Single-Lessons.zip)** |
+| **全册离线 HTML 预览包**<br>`NCE3-LiYanlong-Offline-HTML-Preview.zip` | 无需安装 Anki！解压后直接用浏览器打开即可试看全 60 课 1,479 张精读卡，支持在线播放美音、点击复制时间码与深浅色切换 | 42.0 MB | **[立即下载](https://github.com/cyr480480/nce3-liyanlong-anki/releases/download/v1.0.0/NCE3-LiYanlong-Offline-HTML-Preview.zip)** |
 
 > 💡 **想先试背 1 课再决定？** 直接在本仓库 [`lessons/`](./lessons/) 目录点击任意单课（如 [`01_Lesson 01 A puma at large.apkg`](./lessons/01_Lesson%2001%20A%20puma%20at%20large.apkg)）即可单课下载导入！单课包与主包使用完全一致的 GUID，之后再导入全册主包**不会重复建卡，也不会丢失学习进度**。
 
@@ -184,6 +184,12 @@
 | 60 | Lesson 60 Too early and too late | 5 | 24 | 0 | 58 | [下载 (1150 KB)](./lessons/60_Lesson%2060%20Too%20early%20and%20too%20late.apkg) |
 
 </details>
+
+---
+
+## 🔗 姊妹项目推荐
+
+- 📗 **零基础入门**：[新概念英语第一册 · 胶学 × 刘羽Leo 课程精编全册（Anki 记忆卡包 · 内置美音语音）](https://github.com/cyr480480/nce1-liuyu-leo-anki) — 全册 144 课 1,964 张问答卡，内置 1,679 段离线美式发音。
 
 ---
 
