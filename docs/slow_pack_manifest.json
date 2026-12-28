@@ -1,0 +1,447 @@
+{
+  "generated_at": "2026-12-23 09:32:51",
+  "root_deck": "新概念英语三册 · 慢速美音听音包",
+  "file": "新概念英语三册_精编全册_慢速美音听音包.apkg",
+  "bytes": 50957062,
+  "sha256": "84fa2a94d0cfed6edacf65e500bc76c2a68a7dae56c6dbc74876c7eeb7ed1c0d",
+  "lessons": 60,
+  "notes": 1462,
+  "cards": 1462,
+  "kinds": {
+    "vocab": 354,
+    "sentence": 1108
+  },
+  "media": 1462,
+  "audio_dir": "audio_us_slow",
+  "audio_bytes": 49306040,
+  "voice": "en-US-AriaNeural",
+  "rate": "-20%",
+  "postprocess": "同主包：裁首尾静音（-45dB）+ 两阶段响度归一（全量实测 -17.2～-15.2 LUFS）",
+  "source_main_pack": {
+    "file": "新概念英语三册_精编全册.apkg",
+    "notes": 1479
+  },
+  "note": "独立补充牌组：模型/GUID/牌组均独立于主包，导入不会修改主包卡片；可单独删除。",
+  "lesson_counts": [
+    {
+      "no": 1,
+      "label": "Lesson 01 A puma at large",
+      "cards": 18,
+      "vocab": 7,
+      "sentence": 11
+    },
+    {
+      "no": 2,
+      "label": "Lesson 02 Thirteen equals one",
+      "cards": 13,
+      "vocab": 2,
+      "sentence": 11
+    },
+    {
+      "no": 3,
+      "label": "Lesson 03 An unknown Goddess",
+      "cards": 21,
+      "vocab": 6,
+      "sentence": 15
+    },
+    {
+      "no": 4,
+      "label": "Lesson 04 The double life of Alfred Bloggs",
+      "cards": 17,
+      "vocab": 5,
+      "sentence": 12
+    },
+    {
+      "no": 5,
+      "label": "Lesson 05 The facts",
+      "cards": 17,
+      "vocab": 5,
+      "sentence": 12
+    },
+    {
+      "no": 6,
+      "label": "Lesson 06 Smash & Grab",
+      "cards": 17,
+      "vocab": 3,
+      "sentence": 14
+    },
+    {
+      "no": 7,
+      "label": "Lesson 07 Mutilated ladies",
+      "cards": 18,
+      "vocab": 4,
+      "sentence": 14
+    },
+    {
+      "no": 8,
+      "label": "Lesson 08 A famous monastery",
+      "cards": 19,
+      "vocab": 4,
+      "sentence": 15
+    },
+    {
+      "no": 9,
+      "label": "Lesson 09 Flying cats",
+      "cards": 22,
+      "vocab": 6,
+      "sentence": 16
+    },
+    {
+      "no": 10,
+      "label": "Lesson 10 The loss of the Titanic",
+      "cards": 20,
+      "vocab": 6,
+      "sentence": 14
+    },
+    {
+      "no": 11,
+      "label": "Lesson 11 Not guilty",
+      "cards": 23,
+      "vocab": 6,
+      "sentence": 17
+    },
+    {
+      "no": 12,
+      "label": "Lesson 12 Life on a desert island",
+      "cards": 20,
+      "vocab": 6,
+      "sentence": 14
+    },
+    {
+      "no": 13,
+      "label": "Lesson 13 ‘It’s only me’",
+      "cards": 17,
+      "vocab": 5,
+      "sentence": 12
+    },
+    {
+      "no": 14,
+      "label": "Lesson 14 A noble gangster",
+      "cards": 14,
+      "vocab": 5,
+      "sentence": 9
+    },
+    {
+      "no": 15,
+      "label": "Lesson 15 Fifty pence worth of trouble",
+      "cards": 20,
+      "vocab": 6,
+      "sentence": 14
+    },
+    {
+      "no": 16,
+      "label": "Lesson 16 Mary had a little lamb",
+      "cards": 19,
+      "vocab": 5,
+      "sentence": 14
+    },
+    {
+      "no": 17,
+      "label": "Lesson 17 The longest suspension bridge in the world",
+      "cards": 18,
+      "vocab": 6,
+      "sentence": 12
+    },
+    {
+      "no": 18,
+      "label": "Lesson 18 Electric currents in modern art",
+      "cards": 21,
+      "vocab": 7,
+      "sentence": 14
+    },
+    {
+      "no": 19,
+      "label": "Lesson 19 A very dear cat",
+      "cards": 18,
+      "vocab": 4,
+      "sentence": 14
+    },
+    {
+      "no": 20,
+      "label": "Lesson 20 Pioneer pilots",
+      "cards": 17,
+      "vocab": 3,
+      "sentence": 14
+    },
+    {
+      "no": 21,
+      "label": "Lesson 21 Daniel Mendoza",
+      "cards": 27,
+      "vocab": 6,
+      "sentence": 21
+    },
+    {
+      "no": 22,
+      "label": "Lesson 22 By heart",
+      "cards": 22,
+      "vocab": 6,
+      "sentence": 16
+    },
+    {
+      "no": 23,
+      "label": "Lesson 23 One man’s meat is another man’s poison",
+      "cards": 24,
+      "vocab": 6,
+      "sentence": 18
+    },
+    {
+      "no": 24,
+      "label": "Lesson 24 A skeleton in the cupboard",
+      "cards": 22,
+      "vocab": 7,
+      "sentence": 15
+    },
+    {
+      "no": 25,
+      "label": "Lesson 25 The Cutty Sark",
+      "cards": 28,
+      "vocab": 7,
+      "sentence": 21
+    },
+    {
+      "no": 26,
+      "label": "Lesson 26 Wanted, a large biscuit tin",
+      "cards": 22,
+      "vocab": 5,
+      "sentence": 17
+    },
+    {
+      "no": 27,
+      "label": "Lesson 27 Nothing to sell and nothing to buy",
+      "cards": 23,
+      "vocab": 7,
+      "sentence": 16
+    },
+    {
+      "no": 28,
+      "label": "Lesson 28 Five pounds too dear",
+      "cards": 25,
+      "vocab": 7,
+      "sentence": 18
+    },
+    {
+      "no": 29,
+      "label": "Lesson 29 Funny or not",
+      "cards": 30,
+      "vocab": 9,
+      "sentence": 21
+    },
+    {
+      "no": 30,
+      "label": "Lesson 30 The death of a ghost",
+      "cards": 25,
+      "vocab": 4,
+      "sentence": 21
+    },
+    {
+      "no": 31,
+      "label": "Lesson 31 A lovable eccentric",
+      "cards": 24,
+      "vocab": 4,
+      "sentence": 20
+    },
+    {
+      "no": 32,
+      "label": "Lesson 32 A lost ship",
+      "cards": 24,
+      "vocab": 6,
+      "sentence": 18
+    },
+    {
+      "no": 33,
+      "label": "Lesson 33 A day to remember",
+      "cards": 30,
+      "vocab": 9,
+      "sentence": 21
+    },
+    {
+      "no": 34,
+      "label": "Lesson 34 A happy discovery",
+      "cards": 22,
+      "vocab": 5,
+      "sentence": 17
+    },
+    {
+      "no": 35,
+      "label": "Lesson 35 Justice was done",
+      "cards": 26,
+      "vocab": 7,
+      "sentence": 19
+    },
+    {
+      "no": 36,
+      "label": "Lesson 36 A chance in a million",
+      "cards": 22,
+      "vocab": 6,
+      "sentence": 16
+    },
+    {
+      "no": 37,
+      "label": "Lesson 37 The Westhaven Express",
+      "cards": 32,
+      "vocab": 9,
+      "sentence": 23
+    },
+    {
+      "no": 38,
+      "label": "Lesson 38 The first calendar",
+      "cards": 25,
+      "vocab": 8,
+      "sentence": 17
+    },
+    {
+      "no": 39,
+      "label": "Lesson 39 Nothing to worry about",
+      "cards": 29,
+      "vocab": 9,
+      "sentence": 20
+    },
+    {
+      "no": 40,
+      "label": "Lesson 40 Who’s who",
+      "cards": 22,
+      "vocab": 5,
+      "sentence": 17
+    },
+    {
+      "no": 41,
+      "label": "Lesson 41 illusions of pastoral peace",
+      "cards": 34,
+      "vocab": 9,
+      "sentence": 25
+    },
+    {
+      "no": 42,
+      "label": "Lesson 42 Modern cavemen",
+      "cards": 26,
+      "vocab": 5,
+      "sentence": 21
+    },
+    {
+      "no": 43,
+      "label": "Lesson 43 Fully insured",
+      "cards": 30,
+      "vocab": 6,
+      "sentence": 24
+    },
+    {
+      "no": 44,
+      "label": "Lesson 44 Speed and comfort",
+      "cards": 29,
+      "vocab": 4,
+      "sentence": 25
+    },
+    {
+      "no": 45,
+      "label": "Lesson 45 The power of the press",
+      "cards": 26,
+      "vocab": 5,
+      "sentence": 21
+    },
+    {
+      "no": 46,
+      "label": "Lesson 46 Do it yourself",
+      "cards": 33,
+      "vocab": 8,
+      "sentence": 25
+    },
+    {
+      "no": 47,
+      "label": "Lesson 47 Too high a price ?",
+      "cards": 25,
+      "vocab": 6,
+      "sentence": 19
+    },
+    {
+      "no": 48,
+      "label": "Lesson 48 The silent village",
+      "cards": 37,
+      "vocab": 8,
+      "sentence": 29
+    },
+    {
+      "no": 49,
+      "label": "Lesson 49 The ideal servant",
+      "cards": 29,
+      "vocab": 5,
+      "sentence": 24
+    },
+    {
+      "no": 50,
+      "label": "Lesson 50 New Year resolutions",
+      "cards": 31,
+      "vocab": 5,
+      "sentence": 26
+    },
+    {
+      "no": 51,
+      "label": "Lesson 51 Predicting the future",
+      "cards": 26,
+      "vocab": 5,
+      "sentence": 21
+    },
+    {
+      "no": 52,
+      "label": "Lesson 52 Mud is mud",
+      "cards": 34,
+      "vocab": 6,
+      "sentence": 28
+    },
+    {
+      "no": 53,
+      "label": "Lesson 53 In the public interest",
+      "cards": 30,
+      "vocab": 6,
+      "sentence": 24
+    },
+    {
+      "no": 54,
+      "label": "Lesson 54 Instinct or cleverness?",
+      "cards": 30,
+      "vocab": 5,
+      "sentence": 25
+    },
+    {
+      "no": 55,
+      "label": "Lesson 55 From the earth: Greetings",
+      "cards": 28,
+      "vocab": 5,
+      "sentence": 23
+    },
+    {
+      "no": 56,
+      "label": "Lesson 56 Our neighbor, the river",
+      "cards": 29,
+      "vocab": 9,
+      "sentence": 20
+    },
+    {
+      "no": 57,
+      "label": "Lesson 57 Back in the old country",
+      "cards": 31,
+      "vocab": 7,
+      "sentence": 24
+    },
+    {
+      "no": 58,
+      "label": "Lesson 58 A spot of bother",
+      "cards": 25,
+      "vocab": 6,
+      "sentence": 19
+    },
+    {
+      "no": 59,
+      "label": "Lesson 59 Collecting",
+      "cards": 27,
+      "vocab": 6,
+      "sentence": 21
+    },
+    {
+      "no": 60,
+      "label": "Lesson 60 Too early and too late",
+      "cards": 29,
+      "vocab": 5,
+      "sentence": 24
+    }
+  ]
+}

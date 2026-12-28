@@ -1,0 +1,6 @@
+# Local release staging directory (uploaded to GitHub Releases)
+_release_assets/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
